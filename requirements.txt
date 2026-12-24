@@ -1,0 +1,4 @@
+aiohttp
+certifi
+httpx
+python-dotenv
