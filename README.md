@@ -1,4 +1,4 @@
-# ground_flare
+# Groundflare
 
 Looks up the Cloudflare Gateway categories (Technology, Shopping, ...) of a list of domains.
 
